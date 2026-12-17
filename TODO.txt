@@ -1,0 +1,3 @@
+fix recursive bundle inv check
+
+fix commodity trader spawn cmd

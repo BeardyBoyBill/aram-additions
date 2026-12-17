@@ -1,0 +1,129 @@
+{
+  "music_disc.gatekeeper": {
+    "sounds": [
+      {
+        "name": "records/music_disc_gatekeeper",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.living_mice_synthwave": {
+    "sounds": [
+      {
+        "name": "records/music_disc_living_mice_synthwave",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.moog_city_synthwave": {
+    "sounds": [
+      {
+        "name": "records/music_disc_moog_city_synthwave",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.relic_remix": {
+    "sounds": [
+      {
+        "name": "records/music_disc_relic_remix",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.sweden_acappella": {
+    "sounds": [
+      {
+        "name": "records/music_disc_sweden_acappella",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.sweden_lofi": {
+    "sounds": [
+      {
+        "name": "records/music_disc_sweden_lofi",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.honey_bun": {
+    "sounds": [
+      {
+        "name": "records/music_disc_honey_bun",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.its_a_wonderful_day_for_pie": {
+    "sounds": [
+      {
+        "name": "records/music_disc_its_a_wonderful_day_for_pie",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.yerushalayim": {
+    "sounds": [
+      {
+        "name": "records/music_disc_yerushalayim",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.virtual_insanity": {
+    "sounds": [
+      {
+        "name": "records/music_disc_virtual_insanity",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.1997": {
+    "sounds": [
+      {
+        "name": "records/music_disc_1997",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.bon_matin": {
+    "sounds": [
+      {
+        "name": "records/music_disc_bon_matin",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.radiance": {
+    "sounds": [
+      {
+        "name": "records/music_disc_radiance",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.seaside_sonata": {
+    "sounds": [
+      {
+        "name": "records/music_disc_seaside_sonata",
+        "stream": true
+      }
+    ]
+  },
+  "music.the_riff": {
+    "sounds": [
+        "minecraft:records/music_the_riff"
+    ]
+  },
+  "music.bad_to_the_bone": {
+    "sounds": [
+        "minecraft:records/music_bad_to_the_bone"
+    ]
+  },
+  "music.wonderwall": {
+    "sounds": [
+        "minecraft:records/music_wonderwall"
+    ]
+  }
+}

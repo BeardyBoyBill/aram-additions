@@ -1,0 +1,13 @@
+function new_music:bad_to_the_bone
+function new_music:gatekeeper
+function new_music:honey_bun
+function new_music:living_mice_synthwave
+function new_music:its_a_wonderful_day_for_pie
+function new_music:moog_city_synthwave
+function new_music:relic_remix
+function new_music:sweden_acappella
+function new_music:sweden_lofi
+function new_music:the_riff
+function new_music:virtual_insanity
+function new_music:wonderwall
+function new_music:yerushalayim

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#C#",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:brick",
+    "C": "minecraft:enchanted_golden_apple"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "components": {
+      "minecraft:jukebox_playable": "new_music:sweden_lofi",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "sweden_lofi"
+        ]
+      }
+    }
+  }
+}

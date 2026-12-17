@@ -1,0 +1,110 @@
+{
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "item/music_disc_13"
+    },
+    "cases": [
+      {
+        "when": "gatekeeper",
+        "model": {
+          "type": "model",
+          "model": "item/gatekeeper"
+        }
+      },
+      {
+        "when": "living_mice_synthwave",
+        "model": {
+          "type": "model",
+          "model": "item/living_mice_synthwave"
+        }
+      },
+      {
+        "when": "moog_city_synthwave",
+        "model": {
+          "type": "model",
+          "model": "item/moog_city_synthwave"
+        }
+      },
+      {
+        "when": "relic_remix",
+        "model": {
+          "type": "model",
+          "model": "item/relic_remix"
+        }
+      },
+      {
+        "when": "sweden_acappella",
+        "model": {
+          "type": "model",
+          "model": "item/sweden_acappella"
+        }
+      },
+      {
+        "when": "sweden_lofi",
+        "model": {
+          "type": "model",
+          "model": "item/sweden_lofi"
+        }
+      },
+      {
+        "when": "honey_bun",
+        "model": {
+          "type": "model",
+          "model": "item/honey_bun"
+        }
+      },
+	  {
+        "when": "its_a_wonderful_day_for_pie",
+        "model": {
+          "type": "model",
+          "model": "item/its_a_wonderful_day_for_pie"
+        }
+      },
+      {
+        "when": "yerushalayim",
+        "model": {
+          "type": "model",
+          "model": "item/yerushalayim"
+        }
+      },
+      {
+        "when": "virtual_insanity",
+        "model": {
+          "type": "model",
+          "model": "item/virtual_insanity"
+        }
+      },
+      {
+        "when": "1997",
+        "model": {
+          "type": "model",
+          "model": "item/1997"
+        }
+      },
+      {
+        "when": "bon_matin",
+        "model": {
+          "type": "model",
+          "model": "item/bon_matin"
+        }
+      },
+      {
+        "when": "radiance",
+        "model": {
+          "type": "model",
+          "model": "item/radiance"
+        }
+      },
+      {
+        "when": "seaside_sonata",
+        "model": {
+          "type": "model",
+          "model": "item/seaside_sonata"
+        }
+      }
+    ]
+  }
+}
