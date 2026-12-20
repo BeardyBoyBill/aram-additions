@@ -1,0 +1,1 @@
+give @s command_block[custom_name={"italic":false,"text":"Gold Coin "},item_model="coin",rarity="common",lore=[{"color":"gold","italic":false,"text":"₳ 1"}]] 1
