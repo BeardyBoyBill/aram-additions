@@ -1,2 +1,0 @@
-#give its_a_wonderful_day_for_pie to player
-give @s minecraft:music_disc_13[minecraft:jukebox_playable="new_music:its_a_wonderful_day_for_pie",minecraft:custom_model_data={strings:["its_a_wonderful_day_for_pie"]}]

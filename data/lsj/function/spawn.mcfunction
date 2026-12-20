@@ -1,1 +1,0 @@
-summon mannequin ~ ~ ~ {OnGround:1b,CustomNameVisible:1b,pose:"crouching",hide_description:true,Tags:["Epstein"],CustomName:"littlestjeff1",active_effects:[{id:"minecraft:regeneration",amplifier:2,duration:-1,show_particles:0b}],attributes:[{id:"minecraft:max_health",base:40}],profile:{texture:"minecraft:entity/player/epstein",model:"slim"}}

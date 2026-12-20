@@ -1,1 +1,0 @@
-give @s goat_horn[minecraft:custom_name=[{"text":"Electric Guitar","italic":false}],minecraft:rarity=epic,minecraft:item_model="bad_to_the_bone",minecraft:instrument={range:50,use_duration:2.6,description:"The Destroyers - Bad To The Bone",sound_event:{sound_id:"minecraft:music.bad_to_the_bone"}}]
