@@ -1,0 +1,19 @@
+name: build-pack
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['aram-rp.zip']
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: zip -r -X aram-rp.zip . -x '.git/*' '.github/*' 'aram-rp.zip'
+      - run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add aram-rp.zip
+          git commit -m "Rebuild aram-rp.zip [skip ci]" || exit 0
+          git push
