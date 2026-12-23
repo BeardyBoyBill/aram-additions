@@ -1,0 +1,1 @@
+give @s goat_horn[minecraft:custom_name=[{"text":"Acoustic Guitar","italic":false}],minecraft:rarity=uncommon,minecraft:item_model="wonderwall",minecraft:instrument={range:50,use_duration:5.5,description:"Oasis - Wonderwall",sound_event:{sound_id:"minecraft:music.wonderwall"}}]

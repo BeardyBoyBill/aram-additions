@@ -1,0 +1,2 @@
+#give Gatekeeper to player
+give @s minecraft:music_disc_13[custom_name=[{"text":"Music Disc","italic":false,"color":"red"}],enchantment_glint_override=true,custom_model_data={strings:['gatekeeper']},jukebox_playable='new_music:gatekeeper']

@@ -1,0 +1,1 @@
+give @s chain_command_block[custom_name={"italic":false,"text":"Paper Note"},item_model="note",rarity="uncommon",lore=[{"color":"gold","italic":false,"text":"₳ 64"}]] 1
