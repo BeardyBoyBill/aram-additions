@@ -1,2 +1,0 @@
-#give virtual_insanity to player
-give @s minecraft:music_disc_13[minecraft:rarity=epic,minecraft:jukebox_playable="new_music:virtual_insanity",minecraft:custom_model_data={strings:["virtual_insanity"]}]

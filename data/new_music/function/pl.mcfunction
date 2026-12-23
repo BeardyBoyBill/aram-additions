@@ -1,1 +1,0 @@
-gamerule locator_bar true
