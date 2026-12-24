@@ -1,2 +1,0 @@
-#give Honey Bun to player
-give @s minecraft:music_disc_13[custom_name=[{"text":"Music Bun","italic":false,"color":"gold"}],custom_model_data={strings:['honey_bun']},jukebox_playable='new_music:honey_bun']

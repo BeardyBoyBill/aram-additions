@@ -1,1 +1,0 @@
-give @s goat_horn[minecraft:custom_name=[{"text":"Electric Guitar","italic":false}],minecraft:rarity=rare,minecraft:item_model="the_riff",minecraft:instrument={range:50,use_duration:5,description:"Weezer - The Riff",sound_event:{sound_id:"minecraft:music.the_riff"}}]
