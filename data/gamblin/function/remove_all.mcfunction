@@ -1,0 +1,1 @@
+kill @e[predicate=gamblin:component]

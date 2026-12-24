@@ -1,0 +1,3 @@
+# Update spin counter display (0 spins = hidden, 1-3 = show count)
+execute as @e[tag=slot_text,distance=..1] if score @n[tag=slot_vault,distance=..1] slotSpins matches 0 run data modify entity @s text set value ""
+execute as @e[tag=slot_text,distance=..1] if score @n[tag=slot_vault,distance=..1] slotSpins matches 1.. run data modify entity @s text set value [{"score":{"name":"@n[tag=slot_vault,distance=..1]","objective":"slotSpins"},"color":"yellow"},{"text":"/3","color":"yellow"}]
